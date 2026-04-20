@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iGamerTrust</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="app">
+    <header id="site-header" class="site-header">
+      <div class="container nav-inner">
+        <button id="logo-btn" class="logo" aria-label="Go to home">
+          <span class="logo-main">iGamer<span>Trust</span></span>
+          <span class="logo-sub">Audited Directory</span>
+        </button>
+
+        <nav class="desktop-nav">
+          <button id="nav-home-btn" class="nav-link active">Casinos</button>
+          <a
+            href="https://www.gamstop.co.uk"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="safe-play-btn"
+          >
+            <i data-lucide="shield-check"></i>
+            <span>Safe Play</span>
+          </a>
+        </nav>
+
+        <button id="mobile-menu-toggle" class="mobile-menu-toggle" aria-label="Toggle menu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="mobile-menu hidden">
+        <div class="container mobile-menu-inner">
+          <button id="mobile-home-btn" class="mobile-nav-link">Casinos</button>
+          <a
+            href="https://www.gamstop.co.uk"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="safe-play-btn mobile-safe-play"
+          >
+            <i data-lucide="shield-check"></i>
+            <span>Safe Play</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="app-main"></main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <button id="footer-logo-btn" class="logo footer-logo" aria-label="Go to home">
+              <span class="logo-main">iGamer<span>Trust</span></span>
+              <span class="logo-sub">Audited Directory</span>
+            </button>
+            <p class="footer-copy">
+              Technical review platform for modern gaming operators. Data driven,
+              performance verified and updated daily for the 2026 directory.
+            </p>
+          </div>
+
+          <div>
+            <h4 class="footer-title">Resources</h4>
+            <ul class="footer-links">
+              <li>
+                <a href="https://www.gamcare.org.uk" target="_blank" rel="noopener noreferrer">
+                  <i data-lucide="arrow-right"></i> GamCare
+                </a>
+              </li>
+              <li>
+                <a href="https://www.begambleaware.org" target="_blank" rel="noopener noreferrer">
+                  <i data-lucide="arrow-right"></i> BeGambleAware
+                </a>
+              </li>
+              <li>
+                <a href="https://www.gamstop.co.uk" target="_blank" rel="noopener noreferrer">
+                  <i data-lucide="arrow-right"></i> GamStop
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="legal-card">
+            <h4 class="footer-title legal-title">
+              <i data-lucide="alert-circle"></i>
+              Legal Notice
+            </h4>
+            <div class="legal-list">
+              <p>• 18+ only. Play responsibly.</p>
+              <p>• Affiliate disclosure: Earnings via referrals.</p>
+              <p>• Check local laws before playing.</p>
+              <p>• All ratings subject to periodic audit.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">© 2026 iGamerTrust Network</p>
+          <div class="footer-badges">
+            <span class="badge badge-red">18+</span>
+            <span class="badge badge-indigo">Verified</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
